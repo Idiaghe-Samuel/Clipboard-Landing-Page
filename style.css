@@ -1,0 +1,453 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Libre Franklin", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+body {
+  background-image: url("./images/bg-header-desktop.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  padding-top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 10rem;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 30px;
+}
+
+header .history {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+header .history p {
+  width: 38rem;
+  line-height: 1.5rem;
+}
+
+p {
+  line-height: 1.5rem;
+}
+
+button {
+  padding: 15px 50px;
+  border-radius: 30px;
+  border: none;
+  font-size: medium;
+  font-weight: 600;
+}
+
+.iosBtn {
+  background-color: hsl(171, 66%, 44%);
+  color: white;
+  box-shadow: 0px 7px 0px 0px #1a7f70;
+}
+
+.iosBtn:hover {
+  background-color: #6be1cf;
+  box-shadow: 0px 7px 0px 0px hsl(171, 66%, 44%);
+  cursor: pointer;
+}
+
+.macBtn {
+  background-color: hsl(233, 100%, 69%);
+  box-shadow: 0px 7px 0px 0px #001299;
+  color: white;
+  cursor: pointer;
+}
+
+.macBtn:hover {
+  background-color: #99a5ff;
+  box-shadow: 0px 7px 0px 0px #6173ff;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+footer {
+  background-color: #f2f2f2;
+}
+
+p {
+  color: hsl(201, 11%, 66%);
+}
+
+p {
+  font-size: 18px;
+}
+
+h1 {
+  font-size: 43px;
+}
+
+h2 {
+  font-size: 33px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+.section-1 {
+  width: 45rem;
+}
+
+h1,
+h2,
+h3,
+a {
+  color: hsl(210, 10%, 33%);
+}
+
+.computer {
+  transform: translateX(-12rem);
+}
+
+.computerDiv {
+  display: flex;
+  align-items: center;
+}
+
+.computerScreen {
+  width: 45rem;
+}
+
+.minion-1 p {
+  width: 25rem;
+}
+
+.deviceText {
+  width: 45rem;
+}
+
+.section-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 7rem;
+}
+
+.section-3-sub-1 {
+  display: flex;
+  flex-direction: row;
+}
+
+.section-3-sub-1 p {
+  width: 24rem;
+}
+
+.section-4-sub-1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+a:hover {
+  color: hsl(171, 66%, 44%);
+}
+
+.social:hover {
+  filter: invert(58%) sepia(59%) saturate(507%) hue-rotate(122deg)
+    brightness(93%) contrast(90%);
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.article-sub-1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+.article-sub-1 p {
+  width: 45rem;
+  text-align: center;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 70px;
+}
+
+.socials {
+  display: flex;
+  gap: 25px;
+}
+
+.sub-1 {
+  display: flex;
+  align-items: center;
+  gap: 10rem;
+}
+
+.sub-2 {
+  display: flex;
+  gap: 5rem;
+}
+
+.link-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.link-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media screen and (min-width: 340px) and (max-width: 700px) {
+  body {
+    background-image: url("./images/bg-header-mobile.png");
+  }
+
+  header .history p {
+    width: 21.5rem;
+    line-height: 1.5rem;
+  }
+
+  p {
+    font-size: 18px;
+  }
+
+  h1 {
+    font-size: 33px;
+    text-align: center;
+    width: 20rem;
+  }
+
+  h2 {
+    font-size: 27px;
+    width: 20rem;
+  }
+
+  h3 {
+    font-size: 24px;
+  }
+
+  .btnClass {
+    display: flex;
+    flex-direction: column;
+  }
+
+  button {
+    padding: 15px 100px;
+    border-radius: 30px;
+    border: none;
+    font-size: medium;
+    font-weight: 600;
+  }
+
+  .section-1 {
+    width: 22rem;
+  }
+
+  .computer {
+    transform: translateX(0px);
+  }
+
+  .computerDiv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7rem;
+  }
+
+  .computerScreen {
+    width: 20rem;
+  }
+
+  .minion-1 {
+    text-align: center;
+  }
+
+  .minion-1 p {
+    width: 22rem;
+    text-align: center;
+  }
+
+  .minion-2 {
+    text-align: center;
+  }
+
+  .minion-2 p {
+    width: 22rem;
+    text-align: center;
+  }
+
+  .minion-3 {
+    text-align: center;
+  }
+
+  .minion-3 p {
+    width: 22rem;
+    text-align: center;
+  }
+
+  .devices {
+    width: 23rem;
+  }
+
+  .deviceText {
+    width: 22rem;
+  }
+
+  .superchargeText {
+    width: 20rem;
+  }
+
+  .section-3-sub-1 {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .section-4-sub-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .article-sub-1 h2 {
+    text-align: center;
+  }
+
+  .article-sub-1 p {
+    width: 21.5rem;
+    text-align: center;
+  }
+
+  footer {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sub-1 {
+    display: flex;
+    flex-direction: column;
+    height: 18rem;
+    gap: 40px;
+  }
+
+  .sub-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .link-1 {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .link-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .section-3-sub-1 p {
+    width: 22rem;
+  }
+}
+
+@media screen and (min-width: 700px) and (max-width: 1000px) {
+  .computer {
+    transform: translateX(-6rem);
+  }
+
+  .computerScreen {
+    width: 35rem;
+  }
+
+  .minion-1 p {
+    width: 20rem;
+  }
+
+  .minion-2 p {
+    width: 20rem;
+  }
+
+  .minion-3 p {
+    width: 20rem;
+  }
+
+  .section-3-sub-1 {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .section-4-sub-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  footer {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sub-1 {
+    display: flex;
+    flex-direction: column;
+    height: 18rem;
+    gap: 40px;
+  }
+
+  .sub-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .link-1 {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .link-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .section-3-sub-1 p {
+    width: 22rem;
+  }
+}
